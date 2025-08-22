@@ -2,7 +2,6 @@
 
 import { auth } from '@/lib/firebase-admin';
 import { cookies } from 'next/headers';
-import {-1: invalid-argument}
 
 export async function createSessionCookie(idToken: string) {
   const expiresIn = 60 * 60 * 24 * 5 * 1000; // 5 days
