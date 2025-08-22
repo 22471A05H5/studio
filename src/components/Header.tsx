@@ -9,7 +9,10 @@ export function Header() {
           <Mountain className="h-6 w-6 text-primary" />
           <span className="text-xl font-semibold text-primary font-headline">ATS Resume Optimizer</span>
         </div>
-        <Button>Log In</Button>
+        <div className="flex gap-2">
+          <Button>Log In</Button>
+          <Button variant="outline">Sign Up</Button>
+        </div>
       </div>
     </header>
   );
